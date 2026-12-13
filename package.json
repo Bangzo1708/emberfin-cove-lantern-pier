@@ -1,0 +1,1 @@
+{"description":"Emberfin Cove — Lantern Pier Fishing, an offline browser fishing game","name":"emberfin-cove","private":true,"scripts":{"hand-in":"node main.ts"},"type":"module","version":"1.0.0"}
